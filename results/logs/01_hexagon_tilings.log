@@ -1,0 +1,9 @@
+N=2: {'ice_states': 9074, 'charge_ordered': 40, 'matchings': 20, 'E_co': [-50.75784423941639, -49.86114502818681], 'E_nonco_min': -50.01405022911915, 'rank_first_nonco': 37, 'corr_E_flippable': -0.9622987077192301}
+N=3: {'tilings': 980, 'E': [-115.45011767662979, -112.73289128213423], 'corr_E_flippable': -0.9363372885295076, 'flippable_ground': 13, 'flippable_max': 13, 'degeneracy': 2, 'eps_per_flippable': 0.1950397998121472, 'min_single_flip': 0.6399391941158905}
+N=4 exact: {'tilings': 232848, 'Emin': -206.99254062954776, 'degeneracy': 1} 2s
+{'N': 4, 'hexagons': 37, 'E': -206.9925406295522, 'runs_at_best': 5, 'runs': 5, 'flippable_frac': 0.6486486486486487, 'tilt_gt_half': 0.0, 'rings_tilt_gt_0p1': 1} 3s
+{'N': 5, 'hexagons': 61, 'E': -324.85705685205875, 'runs_at_best': 6, 'runs': 6, 'flippable_frac': 0.6065573770491803, 'tilt_gt_half': 0.01639344262295082, 'rings_tilt_gt_0p1': 2} 4s
+{'N': 6, 'hexagons': 91, 'E': -469.7565222651631, 'runs_at_best': 6, 'runs': 6, 'flippable_frac': 0.5934065934065934, 'tilt_gt_half': 0.04395604395604396, 'rings_tilt_gt_0p1': 2} 6s
+{'N': 8, 'hexagons': 169, 'E': -839.6440721950406, 'runs_at_best': 6, 'runs': 6, 'flippable_frac': 0.5680473372781065, 'tilt_gt_half': 0.10650887573964497, 'rings_tilt_gt_0p1': 2} 11s
+{'N': 12, 'hexagons': 397, 'E': -1901.4724009187762, 'runs_at_best': 4, 'runs': 4, 'flippable_frac': 0.5440806045340051, 'tilt_gt_half': 0.15113350125944586, 'rings_tilt_gt_0p1': 3} 22s
+{'N': 16, 'hexagons': 721, 'E': -3393.2723472385496, 'runs_at_best': 2, 'runs': 4, 'flippable_frac': 0.5298196948682385, 'tilt_gt_half': 0.1664355062413315, 'rings_tilt_gt_0p1': 4} 48s
