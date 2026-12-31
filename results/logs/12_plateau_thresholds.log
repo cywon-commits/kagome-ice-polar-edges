@@ -1,0 +1,28 @@
+nz=4 H=4.0: spin realizations for 27 of 27 charge patterns  1s
+   ell=0.0 D+=0.8169 D-=0.9764 shifts={'3': 3, '4': 2, '5': 11} counts3={'h3': 18, 'h2m': 9, 'h2p': 0, 'nhex': 36} counts4={'h3': 24, 'h2m': 0, 'h2p': 0, 'nhex': 36} counts5={'h3': 21, 'h2m': 6, 'h2p': 0, 'nhex': 36} 8s
+   ell=0.5 D+=0.5483 D-=0.7996 shifts={'3': 7, '4': 2, '5': 11} counts3={'h3': 18, 'h2m': 9, 'h2p': 0, 'nhex': 36} counts4={'h3': 24, 'h2m': 0, 'h2p': 0, 'nhex': 36} counts5={'h3': 21, 'h2m': 6, 'h2p': 0, 'nhex': 36} 17s
+   ell=0.8 D+=0.2977 D-=0.6065 shifts={'3': 3, '4': 2, '5': 11} counts3={'h3': 18, 'h2m': 9, 'h2p': 0, 'nhex': 36} counts4={'h3': 24, 'h2m': 0, 'h2p': 0, 'nhex': 36} counts5={'h3': 21, 'h2m': 6, 'h2p': 0, 'nhex': 36} 25s
+nz=6 H=7.0: spin realizations for 27 of 27 charge patterns  27s
+   ell=0.0 D+=1.4557 D-=1.7080 shifts={'3': 10, '4': 1, '5': 10} counts3={'h3': 30, 'h2m': 15, 'h2p': 0, 'nhex': 60} counts4={'h3': 40, 'h2m': 0, 'h2p': 0, 'nhex': 60} counts5={'h3': 35, 'h2m': 6, 'h2p': 0, 'nhex': 60} 40s
+   ell=0.5 D+=0.9630 D-=1.3070 shifts={'3': 6, '4': 1, '5': 10} counts3={'h3': 30, 'h2m': 15, 'h2p': 0, 'nhex': 60} counts4={'h3': 40, 'h2m': 0, 'h2p': 0, 'nhex': 60} counts5={'h3': 35, 'h2m': 6, 'h2p': 0, 'nhex': 60} 55s
+   ell=0.8 D+=0.4886 D-=0.8900 shifts={'3': 10, '4': 1, '5': 10} counts3={'h3': 30, 'h2m': 15, 'h2p': 0, 'nhex': 60} counts4={'h3': 40, 'h2m': 0, 'h2p': 0, 'nhex': 60} counts5={'h3': 35, 'h2m': 6, 'h2p': 0, 'nhex': 60} 66s
+nz=8 H=10.0: spin realizations for 27 of 27 charge patterns  69s
+   ell=0.0 D+=2.0416 D-=2.3404 shifts={'3': 1, '4': 0, '5': 9} counts3={'h3': 42, 'h2m': 21, 'h2p': 0, 'nhex': 84} counts4={'h3': 56, 'h2m': 0, 'h2p': 0, 'nhex': 84} counts5={'h3': 49, 'h2m': 6, 'h2p': 0, 'nhex': 84} 87s
+   ell=0.5 D+=1.3246 D-=1.7151 shifts={'3': 9, '4': 0, '5': 9} counts3={'h3': 42, 'h2m': 21, 'h2p': 0, 'nhex': 84} counts4={'h3': 56, 'h2m': 0, 'h2p': 0, 'nhex': 84} counts5={'h3': 49, 'h2m': 6, 'h2p': 0, 'nhex': 84} 107s
+   ell=0.8 D+=0.6258 D-=1.0738 shifts={'3': 9, '4': 0, '5': 9} counts3={'h3': 42, 'h2m': 21, 'h2p': 0, 'nhex': 84} counts4={'h3': 56, 'h2m': 0, 'h2p': 0, 'nhex': 84} counts5={'h3': 49, 'h2m': 6, 'h2p': 0, 'nhex': 84} 127s
+nz=12 H=16.0: spin realizations for 27 of 27 charge patterns  136s
+   ell=0.0 D+=3.1716 D-=3.5100 shifts={'3': 7, '4': 1, '5': 7} counts3={'h3': 66, 'h2m': 33, 'h2p': 0, 'nhex': 132} counts4={'h3': 88, 'h2m': 0, 'h2p': 0, 'nhex': 132} counts5={'h3': 77, 'h2m': 6, 'h2p': 0, 'nhex': 132} 168s
+   ell=0.5 D+=2.0059 D-=2.4360 shifts={'3': 7, '4': 1, '5': 7} counts3={'h3': 66, 'h2m': 33, 'h2p': 0, 'nhex': 132} counts4={'h3': 88, 'h2m': 0, 'h2p': 0, 'nhex': 132} counts5={'h3': 77, 'h2m': 6, 'h2p': 0, 'nhex': 132} 201s
+   ell=0.8 D+=0.8586 D-=1.3460 shifts={'3': 11, '4': 1, '5': 7} counts3={'h3': 66, 'h2m': 33, 'h2p': 0, 'nhex': 132} counts4={'h3': 88, 'h2m': 0, 'h2p': 0, 'nhex': 132} counts5={'h3': 77, 'h2m': 6, 'h2p': 0, 'nhex': 132} 234s
+nz=16 H=22.0: spin realizations for 26 of 27 charge patterns  253s
+   ell=0.0 D+=4.2740 D-=4.6299 shifts={'3': 5, '4': 2, '5': 10} counts3={'h3': 90, 'h2m': 45, 'h2p': 0, 'nhex': 180} counts4={'h3': 120, 'h2m': 0, 'h2p': 0, 'nhex': 180} counts5={'h3': 105, 'h2m': 6, 'h2p': 0, 'nhex': 180} 293s
+   ell=0.5 D+=2.6596 D-=3.1071 shifts={'3': 1, '4': 2, '5': 10} counts3={'h3': 90, 'h2m': 45, 'h2p': 0, 'nhex': 180} counts4={'h3': 120, 'h2m': 0, 'h2p': 0, 'nhex': 180} counts5={'h3': 105, 'h2m': 6, 'h2p': 0, 'nhex': 180} 334s
+   ell=0.8 D+=1.0636 D-=1.5685 shifts={'3': 9, '4': 2, '5': 10} counts3={'h3': 90, 'h2m': 45, 'h2p': 0, 'nhex': 180} counts4={'h3': 120, 'h2m': 0, 'h2p': 0, 'nhex': 180} counts5={'h3': 105, 'h2m': 6, 'h2p': 0, 'nhex': 180} 376s
+nz=24 H=34.0: spin realizations for 20 of 27 charge patterns  417s
+   ell=0.0 D+=6.4377 D-=6.8096 shifts={'3': 9, '4': 1, '5': 6} counts3={'h3': 138, 'h2m': 69, 'h2p': 0, 'nhex': 276} counts4={'h3': 184, 'h2m': 0, 'h2p': 0, 'nhex': 276} counts5={'h3': 161, 'h2m': 6, 'h2p': 0, 'nhex': 276} 466s
+   ell=0.5 D+=3.9257 D-=4.3893 shifts={'3': 9, '4': 1, '5': 1} counts3={'h3': 138, 'h2m': 69, 'h2p': 0, 'nhex': 276} counts4={'h3': 184, 'h2m': 0, 'h2p': 0, 'nhex': 276} counts5={'h3': 161, 'h2m': 6, 'h2p': 0, 'nhex': 276} 520s
+   ell=0.8 D+=1.4324 D-=1.9534 shifts={'3': 9, '4': 1, '5': 6} counts3={'h3': 138, 'h2m': 69, 'h2p': 0, 'nhex': 276} counts4={'h3': 184, 'h2m': 0, 'h2p': 0, 'nhex': 276} counts5={'h3': 161, 'h2m': 6, 'h2p': 0, 'nhex': 276} 574s
+nz=32 H=46.0: spin realizations for 12 of 27 charge patterns  653s
+   ell=0.0 D+=8.6071 D-=8.9520 shifts={'3': 9, '4': 0, '5': 11} counts3={'h3': 186, 'h2m': 93, 'h2p': 0, 'nhex': 372} counts4={'h3': 248, 'h2m': 0, 'h2p': 0, 'nhex': 372} counts5={'h3': 217, 'h2m': 6, 'h2p': 0, 'nhex': 372} 703s
+   ell=0.5 D+=5.1628 D-=5.6342 shifts={'3': 9, '4': 0, '5': 11} counts3={'h3': 186, 'h2m': 93, 'h2p': 0, 'nhex': 372} counts4={'h3': 248, 'h2m': 0, 'h2p': 0, 'nhex': 372} counts5={'h3': 217, 'h2m': 6, 'h2p': 0, 'nhex': 372} 758s
+   ell=0.8 D+=1.7721 D-=2.3009 shifts={'3': 9, '4': 0, '5': 11} counts3={'h3': 186, 'h2m': 93, 'h2p': 0, 'nhex': 372} counts4={'h3': 248, 'h2m': 0, 'h2p': 0, 'nhex': 372} counts5={'h3': 217, 'h2m': 6, 'h2p': 0, 'nhex': 372} 806s

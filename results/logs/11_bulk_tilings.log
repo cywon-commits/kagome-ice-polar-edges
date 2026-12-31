@@ -1,0 +1,20 @@
+sqrt3                valid  meta pairs/hex=2.000  para hex=0.000  flippable=0.667
+staggered            valid  meta pairs/hex=0.000  para hex=1.000  flippable=0.000
+chains_same          valid  meta pairs/hex=0.000  para hex=1.000  flippable=0.000
+chains_alternating   valid  meta pairs/hex=1.000  para hex=0.000  flippable=0.000
+chains_112           valid  meta pairs/hex=0.667  para hex=0.333  flippable=0.000
+chains_1112          valid  meta pairs/hex=0.500  para hex=0.500  flippable=0.000
+chains_1122          valid  meta pairs/hex=0.500  para hex=0.500  flippable=0.000
+ell=0.0  sqrt3=-4.54311  staggered=-4.34624  chains_same=-4.34624  chains_alternating=-4.45758  chains_112=-4.42027  chains_1112=-4.40176  chains_1122=-4.40161
+   convergence (sqrt3): ['-4.54315', '-4.54309', '-4.54310']
+   least squares over 7 states: e0=-4.37174 w=0.08569 p=0.02557  max residual=0.00019  2s
+   residuals: {'sqrt3': 0.0, 'staggered': -7e-05, 'chains_same': -7e-05, 'chains_alternating': -0.00016, 'chains_112': 7e-05, 'chains_1112': 4e-05, 'chains_1122': 0.00019}
+ell=0.5  sqrt3=-5.46292  staggered=-5.35264  chains_same=-5.35264  chains_alternating=-5.41459  chains_112=-5.39383  chains_1112=-5.38353  chains_1122=-5.38345
+   convergence (sqrt3): ['-5.46297', '-5.46291', '-5.46292']
+   least squares over 7 states: e0=-5.36609 w=0.04842 p=0.01349  max residual=0.00010  4s
+   residuals: {'sqrt3': -0.0, 'staggered': -4e-05, 'chains_same': -4e-05, 'chains_alternating': -9e-05, 'chains_112': 4e-05, 'chains_1112': 2e-05, 'chains_1122': 0.0001}
+ell=0.8  sqrt3=-9.69921  staggered=-9.67410  chains_same=-9.67410  chains_alternating=-9.68808  chains_112=-9.68340  chains_1112=-9.68107  chains_1122=-9.68106
+   convergence (sqrt3): ['-9.69925', '-9.69920', '-9.69920']
+   least squares over 7 states: e0=-9.67692 w=0.01114 p=0.00283  max residual=0.00002  6s
+   residuals: {'sqrt3': -0.0, 'staggered': -1e-05, 'chains_same': -1e-05, 'chains_alternating': -2e-05, 'chains_112': 1e-05, 'chains_1112': 0.0, 'chains_1122': 2e-05}
+w + p (ell=0): closed form 0.111341 (k=1: 0.107989, k=2: 0.003343, k=3: 9.46e-06)   lattice sums 0.111345
