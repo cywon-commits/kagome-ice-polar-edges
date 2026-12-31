@@ -75,9 +75,10 @@ for H, e1 in ((Hs[4], e1s[4]), (Hs[6], e1s[6])):
     row = dict(H=float(H), npairs=npairs, stable=len(hull), tried=len(rho), h_no_reconstruction=float(hb[0]),
                prediction=float(-e1 / H), plateau_third=[float(hb[j3]), float(hb[j3 - 1])],
                plateau_half=[float(hb[jh]), float(hb[jh - 1])],
-               h_full_vertical=float(hb[-1]), rho=rho[hull].tolist(), h_boundaries=hb.tolist())
+               h_full_vertical=float(hb[-1]), rho=rho[hull].tolist(), h_boundaries=hb.tolist(),
+               rho_all=rho.tolist(), e_all=eC.tolist())
     field.append(row)
-    print({kk: v for kk, v in row.items() if kk not in ("rho", "h_boundaries")}, flush=True)
+    print({kk: v for kk, v in row.items() if kk not in ("rho", "h_boundaries", "rho_all", "e_all")}, flush=True)
 out["field"] = field
 
 (ROOT / "results").mkdir(exist_ok=True)

@@ -56,3 +56,14 @@ proven minima; `docs/summary.md` says which numbers are exact.
 Lengths in honeycomb bond lengths. Energies in `D`, the dipolar coupling at the kagome
 nearest-neighbour distance. Island length `ell` is in bond lengths at fixed moment; `ell = 0`
 is the point dipole. Fields are in `D` per island moment.
+
+## Manuscript figures
+
+Each figure is made at final width by one script (shared style in `figures/style.py`):
+
+    python figures/fig2_edge_energy.py                 # needs results/03, results/07
+    python figures/fig3_reconstruction_staircase.py    # needs results/03
+    python figures/fig5_pair_model.py                  # needs results/11
+    python figures/fig6_thresholds.py                  # needs results/11, results/12 (12_threshold_slopes.json)
+
+`scripts/make_figures.py` draws the earlier exploratory figures, which are not used in the manuscript.
