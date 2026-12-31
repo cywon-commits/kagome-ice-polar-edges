@@ -1,0 +1,26 @@
+ell=0.0  J_meta=-0.24056 J_para=0.12500 J_trans=-0.15625 (trans partners 4)  -12(J_m-J_t)=1.0118
+ell=0.5  J_meta=-0.23487 J_para=0.11769 J_trans=-0.15604 (trans partners 4)  -12(J_m-J_t)=0.9460
+ell=0.8  J_meta=-0.22830 J_para=0.10800 J_trans=-0.15245 (trans partners 4)  -12(J_m-J_t)=0.9101
+   pair model: w=0.0751 p=0.0409 R2=0.997 | N2 at min 36, max 36, bound 36
+nz=5 rho=1/6 states=1764 | one variable: e3=0.2296 R2=0.641 | three: e3=0.2152 em=0.0648 ep=-0.0488 R2=0.998 | min state h3=8 h2m=12 h2p=0 | h3-2h0-h1 spread 2  0s
+   pair model: w=0.0712 p=0.0524 R2=0.995 | N2 at min 48, max 48, bound 48
+nz=5 rho=2/6 states=5776 | one variable: e3=0.1986 R2=0.858 | three: e3=0.2086 em=0.0621 ep=-0.0539 R2=0.996 | min state h3=16 h2m=0 h2p=0 | h3-2h0-h1 spread 4  1s
+   pair model: w=0.0653 p=0.0550 R2=0.990 | N2 at min 42, max 42, bound 36
+nz=5 rho=3/6 states=3888 | one variable: e3=0.1811 R2=0.834 | three: e3=0.1901 em=0.0528 ep=-0.0571 R2=0.995 | min state h3=12 h2m=6 h2p=0 | h3-2h0-h1 spread 6  1s
+   pair model: w=0.0674 p=0.0416 R2=0.986 | N2 at min 28, max 28, bound 24
+nz=5 rho=4/6 states=722 | one variable: e3=0.1511 R2=0.728 | three: e3=0.1953 em=0.0582 ep=-0.0474 R2=0.989 | min state h3=8 h2m=4 h2p=4 | h3-2h0-h1 spread 4  1s
+   pair model: w=0.0699 p=-14.2778 R2=0.979 | N2 at min 14, max 14, bound 12
+nz=5 rho=5/6 states=65 | one variable: e3=0.1179 R2=0.801 | three: e3=0.2024 em=0.0615 ep=14.2841 R2=0.983 | min state h3=4 h2m=2 h2p=8 | h3-2h0-h1 spread 2  1s
+   pair model: w=0.0764 p=0.0392 R2=0.997 | N2 at min 44, max 44, bound 45
+nz=6 rho=1/6 states=10584 | one variable: e3=0.2293 R2=0.653 | three: e3=0.2178 em=0.0660 ep=-0.0474 R2=0.998 | min state h3=10 h2m=14 h2p=0 | h3-2h0-h1 spread 2  2s
+   pair model: w=0.0726 p=0.0503 R2=0.995 | N2 at min 60, max 60, bound 60
+nz=6 rho=2/6 states=43216 | one variable: e3=0.1981 R2=0.877 | three: e3=0.2103 em=0.0617 ep=-0.0525 R2=0.996 | min state h3=20 h2m=0 h2p=0 | h3-2h0-h1 spread 4  4s
+   pair model: w=0.0669 p=0.0532 R2=0.991 | N2 at min 51, max 51, bound 45
+nz=6 rho=3/6 states=23328 | one variable: e3=0.1842 R2=0.812 | three: e3=0.1927 em=0.0536 ep=-0.0574 R2=0.995 | min state h3=15 h2m=6 h2p=0 | h3-2h0-h1 spread 6  5s
+   pair model: w=0.0684 p=0.0418 R2=0.987 | N2 at min 34, max 34, bound 30
+nz=6 rho=4/6 states=2701 | one variable: e3=0.1491 R2=0.701 | three: e3=0.1965 em=0.0573 ep=-0.0488 R2=0.991 | min state h3=10 h2m=4 h2p=6 | h3-2h0-h1 spread 4  5s
+   pair model: w=0.0713 p=-11.6690 R2=0.975 | N2 at min 17, max 17, bound 15
+nz=6 rho=5/6 states=129 | one variable: e3=0.1069 R2=0.823 | three: e3=0.2000 em=0.0590 ep=11.6776 R2=0.984 | min state h3=5 h2m=2 h2p=12 | h3-2h0-h1 spread 2  5s
+ell=0.0 nz=6 by rho: e3 [0.2178, 0.2103, 0.1927, 0.1965, 0.2] | em [0.066, 0.0617, 0.0536, 0.0573, 0.059] | ep [-0.0474, -0.0525, -0.0574, -0.0488, 11.6776] | R2 [0.998, 0.996, 0.995, 0.991, 0.984]
+ell=0.5 nz=6 by rho: e3 [0.124, 0.1185, 0.1045, 0.1084, 0.1114] | em [0.0381, 0.0349, 0.0279, 0.0312, 0.0326] | ep [-0.0255, -0.0291, -0.034, -0.028, 14.6285] | R2 [0.998, 0.996, 0.995, 0.989, 0.979]
+ell=0.8 nz=6 by rho: e3 [0.0301, 0.0275, 0.0202, 0.0229, 0.0247] | em [0.0099, 0.0084, 0.0043, 0.0062, 0.007] | ep [-0.0049, -0.0066, -0.0098, -0.0073, 27.4599] | R2 [0.992, 0.99, 0.993, 0.973, 0.943]
