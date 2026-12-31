@@ -13,6 +13,7 @@ from polar_edges import core as pe  # noqa: E402
 
 rng = np.random.default_rng(7)
 Q_CELLS = 12
+REPEATS = 3
 prev = json.load(open(ROOT / "results" / "02_dumbbell_full_space.json"))
 EPS = {ell: prev["%.1f" % ell]["eps"] for ell in (0.0, 0.5, 0.8)}
 print("selection energies:", EPS)
@@ -38,10 +39,11 @@ for nz in (4, 6, 8, 12, 16):
         J = pe.spin_strip_J(S, ell)
         Emin, info = {}, {}
         for (n, sft), s in cfgs.items():
-            E, sb = pe.anneal_fixed_charges(S, J, s, rng, EPS[ell])
-            if n not in Emin or E < Emin[n]:
-                Emin[n] = E
-                info[n] = (pe.n_flippable(S, sb) / len(S["hexb"]), float((sb * S["e"][:, 1]).sum()))
+            for _ in range(REPEATS):      # a single annealing run can miss the minimum
+                E, sb = pe.anneal_fixed_charges(S, J, s, rng, EPS[ell])
+                if n not in Emin or E < Emin[n]:
+                    Emin[n] = E
+                    info[n] = (pe.n_flippable(S, sb) / len(S["hexb"]), float((sb * S["e"][:, 1]).sum()))
         if len(Emin) == 3:
             D2 = Emin[3] + Emin[5] - 2 * Emin[4]
             row = dict(nz=nz, H=S["H"], ell=ell, E=[float(Emin[n]) for n in (3, 4, 5)], D2=float(D2),
