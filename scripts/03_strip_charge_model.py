@@ -55,7 +55,8 @@ for H, e1, tag in ([(H, e, "measured") for H, e in zip(Hs[1:], e1s[1:])]
 out["density"] = dens
 
 # --- field across the strip: energy per edge site gains 2*rho*H*h
-fr2 = sorted({Fraction(p, q) for q in range(1, 25) for p in range(0, q + 1) if Fraction(p, q) <= Fraction(2, 3)})
+# rho runs from 0 (edge of the slope triangle) through 1/3 (centre) to 1 (vertex): see docs/stage1-symmetry.md
+fr2 = sorted({Fraction(p, q) for q in range(1, 25) for p in range(0, q + 1)})
 field = []
 for H, e1 in ((Hs[4], e1s[4]), (Hs[6], e1s[6])):
     rho = np.array([float(f) for f in fr2])
@@ -69,9 +70,12 @@ for H, e1 in ((Hs[4], e1s[4]), (Hs[6], e1s[6])):
     hull = np.array(hull)
     hb = -np.diff(eC[hull]) / np.diff(rho[hull]) / (2 * H)      # boundary fields between hull densities
     j3 = int(np.argmin(np.abs(rho[hull] - 1 / 3)))
-    row = dict(H=float(H), stable=len(hull), tried=len(rho), h_no_reconstruction=float(hb[0]),
+    npairs = round((H + 0.5) / 1.5)              # zigzag chains - 1; magnetization per cell = npairs - 2 rho H
+    jh = int(np.argmin(np.abs(rho[hull] - 1 / 2)))
+    row = dict(H=float(H), npairs=npairs, stable=len(hull), tried=len(rho), h_no_reconstruction=float(hb[0]),
                prediction=float(-e1 / H), plateau_third=[float(hb[j3]), float(hb[j3 - 1])],
-               h_reversal=float(hb[-1]), rho=rho[hull].tolist(), h_boundaries=hb.tolist())
+               plateau_half=[float(hb[jh]), float(hb[jh - 1])],
+               h_full_vertical=float(hb[-1]), rho=rho[hull].tolist(), h_boundaries=hb.tolist())
     field.append(row)
     print({kk: v for kk, v in row.items() if kk not in ("rho", "h_boundaries")}, flush=True)
 out["field"] = field

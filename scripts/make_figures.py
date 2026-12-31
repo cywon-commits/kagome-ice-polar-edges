@@ -104,27 +104,31 @@ plt.close(fig)
 
 # 4. staircase in an in-plane field across the strip
 fig, ax = plt.subplots(figsize=(6.4, 4.2), layout="constrained")
-xl = (-0.15, 0.10)
+allh = np.concatenate([np.array(row["h_boundaries"]) for row in r3["field"]])
+xl = (1.08 * allh.min(), 1.6 * allh.max())
 for row, col, ls in zip(r3["field"], (RED, BLUE), ("-", "--")):
     rho = np.array(row["rho"])
     hb = np.array(row["h_boundaries"])
+    mag = 1 - 2 * rho * row["H"] / row["npairs"]          # magnetization across the strip, in units of its rho = 0 value
     up = np.clip(np.r_[np.inf, hb], *xl)
     lo = np.clip(np.r_[hb, -np.inf], *xl)
     X, Y = [], []
     for j in range(len(rho) - 1, -1, -1):
         X += [lo[j], up[j]]
-        Y += [1 - 3 * rho[j]] * 2
+        Y += [mag[j]] * 2
     ax.plot(X, Y, color=col, ls=ls, lw=1.6, label="edge rows %.1f apart" % row["H"])
 ax.axhline(0, color="#BBBBBB", lw=0.8, zorder=0)
 ax.axvline(0, color="#BBBBBB", lw=0.8, zorder=0)
 ax.set_xlim(*xl)
-ax.set_ylim(-1.15, 1.15)
-ax.set_yticks([-1, -0.5, 0, 0.5, 1])
+ax.set_ylim(-2.15, 1.2)
+ax.set_yticks([-2, -1, 0, 1])
 ax.set_xlabel("In-plane field across the strip, h (D per island moment)")
-ax.set_ylabel("Magnetization across the strip, 1 − 3ρ")
-ax.legend(loc="upper left")
-ax.annotate("zero-magnetization\nplateau (ρ = 1/3)", (0.0, 0.0), xytext=(0.030, -0.55), ha="left", fontsize=10, arrowprops=dict(arrowstyle="-", color=GREY, lw=0.8))
-ax.set_title("Field-driven staircase of edge reconstruction in a zigzag strip")
+ax.set_ylabel("Magnetization across the strip (units of its ρ = 0 value)")
+ax.legend(loc="lower right")
+ax.text(-0.16, -1.82, "ρ = 1 on the lowest step", ha="left", va="center", color=GREY, fontsize=10)
+ax.text(0.085, 0.84, "ρ = 0 on the top step", ha="center", va="center", color=GREY, fontsize=10)
+ax.annotate("ρ = 1/3", (0.0, 0.0), xytext=(0.25 * xl[1], -0.75), ha="left", fontsize=10, color=GREY, arrowprops=dict(arrowstyle="-", color=GREY, lw=0.8))
+ax.set_title("Field-driven staircase of edge defect density ρ in a zigzag strip")
 fig.savefig(FIG / "field_staircase.png")
 plt.close(fig)
 

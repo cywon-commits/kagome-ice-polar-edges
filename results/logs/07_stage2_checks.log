@@ -1,0 +1,20 @@
+H=  2.5 n= 2  lattice sum +0.29017  formula +0.29017  (log part +0.23162, Bessel part +0.05855)
+H=  5.5 n= 4  lattice sum -0.44238  formula -0.44238  (log part -0.50091, Bessel part +0.05853)
+H= 10.0 n= 7  lattice sum -1.01939  formula -1.01939  (log part -1.07792, Bessel part +0.05853)
+H= 17.5 n=12  lattice sum -1.56817  formula -1.56817  (log part -1.62670, Bessel part +0.05853)
+H= 29.5 n=20  lattice sum -2.08451  formula -2.08451  (log part -2.14304, Bessel part +0.05853)
+H= 47.5 n=32  lattice sum -2.55762  formula -2.55762  (log part -2.61615, Bessel part +0.05853)
+H= 77.5 n=52  lattice sum -3.04512  formula -3.04512  (log part -3.10366, Bessel part +0.05853)
+closed form: ln H0 = 1.3084, H0 = 3.7002   (fit to the lattice sums: 3.6082)
+{'ell': 0.0, 'nz': 3, 'H': 2.5, 'full_minus_third': -0.3664850432545279, 'charge_order': 0.0, 'Mx': 0.21650635094610968} 2s
+{'ell': 0.0, 'nz': 4, 'H': 4.0, 'full_minus_third': 1.375610736431554e-11, 'charge_order': 0.7777777777777778, 'Mx': 0.0} 4s
+{'ell': 0.0, 'nz': 5, 'H': 5.5, 'full_minus_third': 1.8189894035458565e-11, 'charge_order': 0.8333333333333334, 'Mx': 0.08247860988423225} 8s
+{'ell': 0.0, 'nz': 6, 'H': 7.0, 'full_minus_third': 2.5977442419389263e-11, 'charge_order': 0.8666666666666667, 'Mx': 3.483052626275001e-17} 12s
+{'ell': 0.5, 'nz': 3, 'H': 2.5, 'full_minus_third': -0.6124409676341713, 'charge_order': 0.0, 'Mx': 0.21650635094610968} 14s
+{'ell': 0.5, 'nz': 4, 'H': 4.0, 'full_minus_third': 1.5347723092418164e-12, 'charge_order': 0.7777777777777778, 'Mx': 4.0371746350005693e-17} 17s
+{'ell': 0.5, 'nz': 5, 'H': 5.5, 'full_minus_third': 2.3305801732931286e-12, 'charge_order': 0.8333333333333334, 'Mx': 0.08247860988423225} 20s
+{'ell': 0.5, 'nz': 6, 'H': 7.0, 'full_minus_third': 3.467448550509289e-12, 'charge_order': 0.8666666666666667, 'Mx': 1.3061447348531253e-17} 25s
+{'ell': 0.8, 'nz': 3, 'H': 2.5, 'full_minus_third': -0.8669534451888126, 'charge_order': 0.0, 'Mx': 0.21650635094610968} 27s
+{'ell': 0.8, 'nz': 4, 'H': 4.0, 'full_minus_third': 4.661160346586257e-12, 'charge_order': 0.7777777777777778, 'Mx': 0.0} 29s
+{'ell': 0.8, 'nz': 5, 'H': 5.5, 'full_minus_third': 2.6489033189136535e-11, 'charge_order': 0.8333333333333334, 'Mx': 0.08247860988423225} 33s
+{'ell': 0.8, 'nz': 6, 'H': 7.0, 'full_minus_third': 2.2509993868879974e-11, 'charge_order': 0.8666666666666667, 'Mx': 1.3061447348531253e-17} 37s
