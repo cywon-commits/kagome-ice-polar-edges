@@ -1,0 +1,39 @@
+q=6 nz=2 rho=0/6 states=4 E=[-48.0991, -59.6811, -111.1138] flippable=0.000 0s
+q=6 nz=2 rho=1/6 states=49 E=[-48.9053, -60.374, -111.6774] flippable=0.333 0s
+q=6 nz=2 rho=2/6 states=42 E=[-49.5965, -60.97, -112.1741] flippable=0.667 0s
+q=6 nz=2 rho=3/6 states=36 E=[-50.0827, -61.3786, -112.5125] flippable=1.000 0s
+q=6 nz=2 rho=4/6 states=84 E=[-49.5965, -60.97, -112.1741] flippable=0.667 0s
+q=6 nz=2 rho=5/6 states=49 E=[-48.9053, -60.374, -111.6774] flippable=0.333 0s
+q=6 nz=2 rho=6/6 states=4 E=[-48.0991, -59.6811, -111.1138] flippable=0.000 0s
+q=6 nz=3 rho=0/6 states=8 E=[-73.5475, -90.862, -167.9198] flippable=0.000 0s
+q=6 nz=3 rho=1/6 states=294 E=[-74.3488, -91.4822, -168.36] flippable=0.333 0s
+q=6 nz=3 rho=2/6 states=312 E=[-74.9705, -91.9232, -168.6218] flippable=0.667 0s
+q=6 nz=3 rho=3/6 states=216 E=[-74.4118, -91.4317, -168.2149] flippable=0.500 0s
+q=6 nz=3 rho=4/6 states=312 E=[-71.6604, -88.8949, -165.8707] flippable=0.333 0s
+q=6 nz=3 rho=5/6 states=98 E=[-68.3178, -85.773, -162.9527] flippable=0.167 0s
+q=6 nz=3 rho=6/6 states=4 E=[-64.7595, -82.444, -159.8421] flippable=0.000 0s
+q=6 nz=4 rho=0/6 states=16 E=[-99.497, -122.5513, -225.2465] flippable=0.000 0s
+q=6 nz=4 rho=1/6 states=1764 E=[-101.0885, -123.8431, -226.2349] flippable=0.333 0s
+q=6 nz=4 rho=2/6 states=2328 E=[-102.1659, -124.6366, -226.7516] flippable=0.667 1s
+q=6 nz=4 rho=3/6 states=1296 E=[-101.0977, -123.7452, -226.0532] flippable=0.500 1s
+q=6 nz=4 rho=4/6 states=1164 E=[-97.2441, -120.2332, -222.8524] flippable=0.333 1s
+q=6 nz=4 rho=5/6 states=196 E=[-92.2402, -115.5915, -218.5569] flippable=0.167 1s
+q=6 nz=4 rho=6/6 states=4 E=[-86.7912, -110.5048, -213.8165] flippable=0.000 1s
+q=6 nz=5 rho=0/6 states=32 E=[-125.6686, -154.4641, -282.7989] flippable=0.000 1s
+q=6 nz=5 rho=1/6 states=10584 E=[-127.8805, -156.2664, -284.1963] flippable=0.333 1s
+q=6 nz=5 rho=2/6 states=17376 E=[-129.3965, -157.3864, -284.9196] flippable=0.667 2s
+q=6 nz=5 rho=3/6 states=7776 E=[-127.8911, -156.1698, -284.0077] flippable=0.500 3s
+q=6 nz=5 rho=4/6 states=4344 E=[-123.2009, -151.9567, -280.2384] flippable=0.333 3s
+q=6 nz=5 rho=5/6 states=392 E=[-117.0302, -146.2831, -275.0424] flippable=0.167 3s
+q=6 nz=5 rho=6/6 states=4 E=[-110.1836, -139.9326, -269.1683] flippable=0.000 3s
+q=6 nz=6 rho=0/6 states=64 E=[-151.9653, -186.5025, -340.4775] flippable=0.000 4s
+q=6 nz=6 rho=1/6 states=63504 E=[-154.7847, -188.8005, -342.2508] flippable=0.333 7s
+q=6 nz=6 rho=2/6 states=129696 E=[-156.6463, -190.1551, -343.106] flippable=0.667 14s
+q=6 nz=6 rho=3/6 states=46656 E=[-154.7438, -188.6534, -342.0211] flippable=0.500 17s
+q=6 nz=6 rho=4/6 states=16212 E=[-149.3676, -183.8902, -337.8344] flippable=0.333 18s
+q=6 nz=6 rho=5/6 states=784 E=[-142.2539, -177.4084, -331.9621] flippable=0.167 18s
+q=6 nz=6 rho=6/6 states=4 E=[-134.2498, -170.0358, -325.1983] flippable=0.000 18s
+q=6 nz=7 rho=2/6 states=968064 E=[-183.8974, -222.9251, -401.2938] 73s
+q=6 nz=7 rho=3/6 states=279936 E=[-181.6276, -221.1683, -400.0658] 89s
+q=6 nz=7 rho=4/6 states=60504 E=[-175.6391, -215.9287, -395.5358] 94s
+q=12 nz=4 n=3 states=608200 E=[-203.5659, -248.7761, -453.2567] 171s

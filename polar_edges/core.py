@@ -586,3 +586,39 @@ def anneal_fixed_charges(S, J, s0, rng, eps, sweeps=1200):
         if E < best[0] - 1e-9:
             best = (E, s.copy())
     return best
+
+
+def enumerate_fixed(S, Qt, cap=3_000_000):
+    """All spin states of the strip with vertex charges Qt (bonds visited row by row)."""
+    nB, BA = S["nB"], S["BA"]
+    order = np.lexsort((S["pos"][:, 0], -S["pos"][:, 1]))
+    target = np.where(S["sub"] == 0, Qt, -Qt).astype(int)        # required sum of sigma at each vertex
+    rem = np.bincount(BA.ravel(), minlength=S["nV"]).astype(int)
+    part = np.zeros(S["nV"], int)
+    s = np.zeros(nB, np.int8)
+    out = []
+    ends = [(int(BA[b, 0]), int(BA[b, 1])) for b in order]
+
+    def rec(k):
+        if k == nB:
+            out.append(s.copy())
+            if len(out) > cap:
+                raise OverflowError
+            return
+        b = order[k]
+        u, v = ends[k]
+        rem[u] -= 1
+        rem[v] -= 1
+        for val in (1, -1):
+            part[u] += val
+            part[v] += val
+            if abs(target[u] - part[u]) <= rem[u] and abs(target[v] - part[v]) <= rem[v]:
+                s[b] = val
+                rec(k + 1)
+            part[u] -= val
+            part[v] -= val
+        rem[u] += 1
+        rem[v] += 1
+
+    rec(0)
+    return np.array(out, dtype=np.int8)
