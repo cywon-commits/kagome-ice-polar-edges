@@ -163,3 +163,7 @@
 - `figures/style.py`(공통 양식)와 데이터 그림 초안 네 개(Fig. 2, 3, 5, 6)를 최종 폭 3.375 in로 만들었다. 겹침·잘림 점검 통과(P3의 일부). Fig. 1과 Fig. 4는 구성 승인 뒤 작성.
 - `manuscript/`에 REVTeX 4.2 틀(`main.tex`, `refs.bib`, `CHANGES.md`). REVTeX 4.2f 배포본(revtex-tds-2023-05-30)으로 `manuscript/build.sh`가 오류 없이 컴파일한다(글꼴 모두 내장, Type 3 없음). 그림은 build.sh가 figures/의 PDF를 복사해 쓴다.
 - 참고문헌은 모두 TODO- 접두어(원문 미확인).
+
+## 원고 v1 (2027-01-01)
+
+본문 초고 완성(W3·W4의 초안), Fig. 1~6, Table I~II, 부록 A~D. REVTeX 4.2f `prb`로 9쪽, 경고 없음. 남은 일: 참고문헌 보강과 TODO 네 편의 원문 확인(W7), 수치 대응표(P2), 기호표와 용어 점검(W6), 공저자와 AI 사용 문장 확인, 그 뒤 검토 가이드 R0.

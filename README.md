@@ -61,9 +61,12 @@ is the point dipole. Fields are in `D` per island moment.
 
 Each figure is made at final width by one script (shared style in `figures/style.py`):
 
+    python figures/fig1_polar_edges.py                 # needs data/example_states.npz (scripts/13)
     python figures/fig2_edge_energy.py                 # needs results/03, results/07
     python figures/fig3_reconstruction_staircase.py    # needs results/03
-    python figures/fig5_pair_model.py                  # needs results/11
+    python figures/fig4_pair_model.py                  # needs results/11
+    python figures/fig5_strip_states.py                # needs data/example_states.npz (scripts/13)
     python figures/fig6_thresholds.py                  # needs results/11, results/12 (12_threshold_slopes.json)
 
+Build the manuscript with `manuscript/build.sh` (set `REVTEX_TDS` if REVTeX 4.2 is not installed).
 `scripts/make_figures.py` draws the earlier exploratory figures, which are not used in the manuscript.

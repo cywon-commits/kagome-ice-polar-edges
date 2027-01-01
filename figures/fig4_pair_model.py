@@ -1,5 +1,5 @@
-"""Fig. 5: the meta-pair model reproduces the lattice sums of periodic bulk tilings.
-python figures/fig5_pair_model.py   Reads results/11_bulk_tilings.json."""
+"""Fig. 4: the meta-pair model reproduces the lattice sums of periodic bulk tilings.
+python figures/fig4_pair_model.py   Reads results/11_bulk_tilings.json."""
 import json
 import sys
 from pathlib import Path
@@ -38,4 +38,4 @@ def make():
 
 
 if __name__ == "__main__":
-    style.save(make(), "fig5_pair_model")
+    style.save(make(), "fig4_pair_model")
