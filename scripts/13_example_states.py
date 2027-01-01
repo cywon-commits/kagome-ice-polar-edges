@@ -29,9 +29,13 @@ def charges_for(S, n, sft):
 # Fig. 2
 S = pe.spin_strip(5, 6)
 J = pe.spin_strip_J(S, 0.0)
-s0 = np.ones(S["nB"], np.int8)
-s0[S["chains"][:, 0::2]] = -1
-out["f1_rho0"] = s0
+st0 = pe.enumerate_fixed(S, charges_for(S, 0, 0))            # all coverings without edge defects
+E0 = 0.5 * ((st0.astype(float) @ J) * st0).sum(1)
+out["f1_rho0"] = st0[int(np.argmin(E0))].copy()
+sq = np.ones(S["nB"], np.int8)
+sq[S["chains"][:, 0::2]] = -1                                 # all dimers parallel
+print("Fig. 2(a): %d coverings without defects; lowest %.4f D, highest %.4f D, all-parallel covering %.4f D" % (
+    len(st0), E0.min(), E0.max(), 0.5 * sq @ J @ sq))
 best = None
 for sft in range(3):
     st = pe.enumerate_fixed(S, charges_for(S, 2, sft))
@@ -64,4 +68,7 @@ for n in (3, 4, 5):
                 bestn = (float(E), sb.copy(), sft)
     out["f5_n%d" % n] = bestn[1].astype(np.int8)
     print("Fig. 6 state, %d defects per edge: E = %.4f D (script 12: %.4f), shift %d" % (n, bestn[0], ref["E"][str(n)], bestn[2]))
-np.savez_compressed(ROOT / "data" / "example_states.npz", **out)
+p = ROOT / "data" / "example_states.npz"
+old = dict(np.load(p)) if p.exists() else {}
+old.update(out)                                               # keep states written by other scripts (14)
+np.savez_compressed(p, **old)
