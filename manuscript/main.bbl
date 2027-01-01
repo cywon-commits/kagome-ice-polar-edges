@@ -51,7 +51,7 @@
 \let\auto@bib@innerbib\@empty
 %</preamble>
 \bibitem [{\citenamefont {Wills}\ \emph {et~al.}(2002)\citenamefont {Wills},
-  \citenamefont {Ballou},\ and\ \citenamefont {Lacroix}}]{TODO-Wills2002}%
+  \citenamefont {Ballou},\ and\ \citenamefont {Lacroix}}]{Wills2002}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~S.}\ \bibnamefont
   {Wills}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Ballou}},\ and\
@@ -114,18 +114,6 @@
   {https://doi.org/10.1103/revmodphys.85.1473} {\bibfield  {journal} {\bibinfo
   {journal} {Rev. Mod. Phys.}\ }\textbf {\bibinfo {volume} {85}},\ \bibinfo
   {pages} {1473} (\bibinfo {year} {2013})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Udagawa}\ \emph {et~al.}(2002)\citenamefont
-  {Udagawa}, \citenamefont {Ogata},\ and\ \citenamefont
-  {Hiroi}}]{TODO-Udagawa2002}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
-  {Udagawa}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Ogata}},\
-  and\ \bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont {Hiroi}},\ }\bibfield
-   {title} {\bibinfo {title} {Exact result of ground-state entropy for ising
-  pyrochlore magnets under a magnetic field along [111] axis},\ }\href
-  {https://doi.org/10.1143/jpsj.71.2365} {\bibfield  {journal} {\bibinfo
-  {journal} {J. Phys. Soc. Jpn.}\ }\textbf {\bibinfo {volume} {71}},\ \bibinfo
-  {pages} {2365} (\bibinfo {year} {2002})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Moessner}\ and\ \citenamefont
   {Sondhi}(2003)}]{Moessner2003}%
   \BibitemOpen
@@ -136,6 +124,17 @@
   {https://doi.org/10.1103/physrevb.68.064411} {\bibfield  {journal} {\bibinfo
   {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {68}},\ \bibinfo
   {pages} {064411} (\bibinfo {year} {2003})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Udagawa}\ \emph {et~al.}(2002)\citenamefont
+  {Udagawa}, \citenamefont {Ogata},\ and\ \citenamefont {Hiroi}}]{Udagawa2002}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Udagawa}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Ogata}},\
+  and\ \bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont {Hiroi}},\ }\bibfield
+   {title} {\bibinfo {title} {Exact result of ground-state entropy for ising
+  pyrochlore magnets under a magnetic field along [111] axis},\ }\href
+  {https://doi.org/10.1143/jpsj.71.2365} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Phys. Soc. Jpn.}\ }\textbf {\bibinfo {volume} {71}},\ \bibinfo
+  {pages} {2365} (\bibinfo {year} {2002})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Kasteleyn}(1963)}]{TODO-Kasteleyn1963}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.~W.}\ \bibnamefont
@@ -153,7 +152,17 @@
   }\href {https://doi.org/10.1088/0305-4470/15/11/011} {\bibfield  {journal}
   {\bibinfo  {journal} {J. Phys. A}\ }\textbf {\bibinfo {volume} {15}},\
   \bibinfo {pages} {L631} (\bibinfo {year} {1982})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Henley}(2010)}]{TODO-Henley2010}%
+\bibitem [{\citenamefont {Kenyon}\ \emph {et~al.}(2006)\citenamefont {Kenyon},
+  \citenamefont {Okounkov},\ and\ \citenamefont {Sheffield}}]{Kenyon2006}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Kenyon}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Okounkov}},\
+  and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Sheffield}},\
+  }\bibfield  {title} {\bibinfo {title} {Dimers and amoebae},\ }\href
+  {https://doi.org/10.4007/annals.2006.163.1019} {\bibfield  {journal}
+  {\bibinfo  {journal} {Ann. Math.}\ }\textbf {\bibinfo {volume} {163}},\
+  \bibinfo {pages} {1019} (\bibinfo {year} {2006})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Henley}(2010)}]{Henley2010}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~L.}\ \bibnamefont
   {Henley}},\ }\bibfield  {title} {\bibinfo {title} {The ``{Coulomb} phase'' in
@@ -201,7 +210,7 @@
   \citenamefont {Nisoli}, \citenamefont {Freitas}, \citenamefont {Li},
   \citenamefont {McConville}, \citenamefont {Cooley}, \citenamefont {Lund},
   \citenamefont {Samarth}, \citenamefont {Leighton}, \citenamefont {Crespi},\
-  and\ \citenamefont {Schiffer}}]{TODO-Wang2006}%
+  and\ \citenamefont {Schiffer}}]{Wang2006}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~F.}\ \bibnamefont
   {Wang}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Nisoli}},
@@ -219,9 +228,32 @@
   {\bibfield  {journal} {\bibinfo  {journal} {Nature (London)}\ }\textbf
   {\bibinfo {volume} {439}},\ \bibinfo {pages} {303} (\bibinfo {year}
   {2006})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Skj{\ae}rv{\o}}\ \emph {et~al.}(2020)\citenamefont
+  {Skj{\ae}rv{\o}}, \citenamefont {Marrows}, \citenamefont {Stamps},\ and\
+  \citenamefont {Heyderman}}]{Skjaervo2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~H.}\ \bibnamefont
+  {Skj{\ae}rv{\o}}}, \bibinfo {author} {\bibfnamefont {C.~H.}\ \bibnamefont
+  {Marrows}}, \bibinfo {author} {\bibfnamefont {R.~L.}\ \bibnamefont
+  {Stamps}},\ and\ \bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont
+  {Heyderman}},\ }\bibfield  {title} {\bibinfo {title} {Advances in artificial
+  spin ice},\ }\href {https://doi.org/10.1038/s42254-019-0118-3} {\bibfield
+  {journal} {\bibinfo  {journal} {Nat. Rev. Phys.}\ }\textbf {\bibinfo {volume}
+  {2}},\ \bibinfo {pages} {13} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rougemaille}\ and\ \citenamefont
+  {Canals}(2019)}]{Rougemaille2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Rougemaille}}\ and\ \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Canals}},\ }\bibfield  {title} {\bibinfo {title} {Cooperative magnetic
+  phenomena in artificial spin systems: spin liquids, coulomb phase and
+  fragmentation of magnetism -- a colloquium},\ }\href
+  {https://doi.org/10.1140/epjb/e2018-90346-7} {\bibfield  {journal} {\bibinfo
+  {journal} {Eur. Phys. J. B}\ }\textbf {\bibinfo {volume} {92}},\ \bibinfo
+  {pages} {62} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Tanaka}\ \emph {et~al.}(2006)\citenamefont {Tanaka},
   \citenamefont {Saitoh}, \citenamefont {Miyajima}, \citenamefont {Yamaoka},\
-  and\ \citenamefont {Iye}}]{TODO-Tanaka2006}%
+  and\ \citenamefont {Iye}}]{Tanaka2006}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
   {Tanaka}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Saitoh}},
@@ -234,7 +266,7 @@
   {73}},\ \bibinfo {pages} {052411} (\bibinfo {year} {2006})}\BibitemShut
   {NoStop}%
 \bibitem [{\citenamefont {Qi}\ \emph {et~al.}(2008)\citenamefont {Qi},
-  \citenamefont {Brintlinger},\ and\ \citenamefont {Cumings}}]{TODO-Qi2008}%
+  \citenamefont {Brintlinger},\ and\ \citenamefont {Cumings}}]{Qi2008}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
   {Qi}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Brintlinger}},\
@@ -244,72 +276,6 @@
   {https://doi.org/10.1103/physrevb.77.094418} {\bibfield  {journal} {\bibinfo
   {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {77}},\ \bibinfo
   {pages} {094418} (\bibinfo {year} {2008})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Skj{\ae}rv{\o}}\ \emph {et~al.}(2020)\citenamefont
-  {Skj{\ae}rv{\o}}, \citenamefont {Marrows}, \citenamefont {Stamps},\ and\
-  \citenamefont {Heyderman}}]{TODO-Skjaervo2020}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~H.}\ \bibnamefont
-  {Skj{\ae}rv{\o}}}, \bibinfo {author} {\bibfnamefont {C.~H.}\ \bibnamefont
-  {Marrows}}, \bibinfo {author} {\bibfnamefont {R.~L.}\ \bibnamefont
-  {Stamps}},\ and\ \bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont
-  {Heyderman}},\ }\bibfield  {title} {\bibinfo {title} {Advances in artificial
-  spin ice},\ }\href {https://doi.org/10.1038/s42254-019-0118-3} {\bibfield
-  {journal} {\bibinfo  {journal} {Nat. Rev. Phys.}\ }\textbf {\bibinfo {volume}
-  {2}},\ \bibinfo {pages} {13} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Rougemaille}\ and\ \citenamefont
-  {Canals}(2019)}]{TODO-Rougemaille2019}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
-  {Rougemaille}}\ and\ \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
-  {Canals}},\ }\bibfield  {title} {\bibinfo {title} {Cooperative magnetic
-  phenomena in artificial spin systems: spin liquids, coulomb phase and
-  fragmentation of magnetism -- a colloquium},\ }\href
-  {https://doi.org/10.1140/epjb/e2018-90346-7} {\bibfield  {journal} {\bibinfo
-  {journal} {Eur. Phys. J. B}\ }\textbf {\bibinfo {volume} {92}},\ \bibinfo
-  {pages} {62} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Mellado}\ \emph {et~al.}(2010)\citenamefont
-  {Mellado}, \citenamefont {Petrova}, \citenamefont {Shen},\ and\ \citenamefont
-  {Tchernyshyov}}]{TODO-Mellado2010}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
-  {Mellado}}, \bibinfo {author} {\bibfnamefont {O.}~\bibnamefont {Petrova}},
-  \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Shen}},\ and\ \bibinfo
-  {author} {\bibfnamefont {O.}~\bibnamefont {Tchernyshyov}},\ }\bibfield
-  {title} {\bibinfo {title} {Dynamics of magnetic charges in artificial spin
-  ice},\ }\href {https://doi.org/10.1103/physrevlett.105.187206} {\bibfield
-  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
-  {volume} {105}},\ \bibinfo {pages} {187206} (\bibinfo {year}
-  {2010})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Ladak}\ \emph {et~al.}(2010)\citenamefont {Ladak},
-  \citenamefont {Read}, \citenamefont {Perkins}, \citenamefont {Cohen},\ and\
-  \citenamefont {Branford}}]{TODO-Ladak2010}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
-  {Ladak}}, \bibinfo {author} {\bibfnamefont {D.~E.}\ \bibnamefont {Read}},
-  \bibinfo {author} {\bibfnamefont {G.~K.}\ \bibnamefont {Perkins}}, \bibinfo
-  {author} {\bibfnamefont {L.~F.}\ \bibnamefont {Cohen}},\ and\ \bibinfo
-  {author} {\bibfnamefont {W.~R.}\ \bibnamefont {Branford}},\ }\bibfield
-  {title} {\bibinfo {title} {Direct observation of magnetic monopole defects in
-  an artificial spin-ice system},\ }\href {https://doi.org/10.1038/nphys1628}
-  {\bibfield  {journal} {\bibinfo  {journal} {Nat. Phys.}\ }\textbf {\bibinfo
-  {volume} {6}},\ \bibinfo {pages} {359} (\bibinfo {year} {2010})}\BibitemShut
-  {NoStop}%
-\bibitem [{\citenamefont {Mengotti}\ \emph {et~al.}(2011)\citenamefont
-  {Mengotti}, \citenamefont {Heyderman}, \citenamefont {Rodr{\'\i}guez},
-  \citenamefont {Nolting}, \citenamefont {H{\"u}gli},\ and\ \citenamefont
-  {Braun}}]{TODO-Mengotti2011}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
-  {Mengotti}}, \bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont
-  {Heyderman}}, \bibinfo {author} {\bibfnamefont {A.~F.}\ \bibnamefont
-  {Rodr{\'\i}guez}}, \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
-  {Nolting}}, \bibinfo {author} {\bibfnamefont {R.~V.}\ \bibnamefont
-  {H{\"u}gli}},\ and\ \bibinfo {author} {\bibfnamefont {H.-B.}\ \bibnamefont
-  {Braun}},\ }\bibfield  {title} {\bibinfo {title} {Real-space observation of
-  emergent magnetic monopoles and associated dirac strings in artificial kagome
-  spin ice},\ }\href {https://doi.org/10.1038/nphys1794} {\bibfield  {journal}
-  {\bibinfo  {journal} {Nat. Phys.}\ }\textbf {\bibinfo {volume} {7}},\
-  \bibinfo {pages} {68} (\bibinfo {year} {2011})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Rougemaille}\ \emph {et~al.}(2011)\citenamefont
   {Rougemaille}, \citenamefont {Montaigne}, \citenamefont {Canals},
   \citenamefont {Duluard}, \citenamefont {Lacour}, \citenamefont {Hehn},
@@ -332,11 +298,54 @@
   {https://doi.org/10.1103/physrevlett.106.057209} {\bibfield  {journal}
   {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {106}},\
   \bibinfo {pages} {057209} (\bibinfo {year} {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mellado}\ \emph {et~al.}(2010)\citenamefont
+  {Mellado}, \citenamefont {Petrova}, \citenamefont {Shen},\ and\ \citenamefont
+  {Tchernyshyov}}]{Mellado2010}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Mellado}}, \bibinfo {author} {\bibfnamefont {O.}~\bibnamefont {Petrova}},
+  \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Shen}},\ and\ \bibinfo
+  {author} {\bibfnamefont {O.}~\bibnamefont {Tchernyshyov}},\ }\bibfield
+  {title} {\bibinfo {title} {Dynamics of magnetic charges in artificial spin
+  ice},\ }\href {https://doi.org/10.1103/physrevlett.105.187206} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
+  {volume} {105}},\ \bibinfo {pages} {187206} (\bibinfo {year}
+  {2010})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ladak}\ \emph {et~al.}(2010)\citenamefont {Ladak},
+  \citenamefont {Read}, \citenamefont {Perkins}, \citenamefont {Cohen},\ and\
+  \citenamefont {Branford}}]{Ladak2010}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Ladak}}, \bibinfo {author} {\bibfnamefont {D.~E.}\ \bibnamefont {Read}},
+  \bibinfo {author} {\bibfnamefont {G.~K.}\ \bibnamefont {Perkins}}, \bibinfo
+  {author} {\bibfnamefont {L.~F.}\ \bibnamefont {Cohen}},\ and\ \bibinfo
+  {author} {\bibfnamefont {W.~R.}\ \bibnamefont {Branford}},\ }\bibfield
+  {title} {\bibinfo {title} {Direct observation of magnetic monopole defects in
+  an artificial spin-ice system},\ }\href {https://doi.org/10.1038/nphys1628}
+  {\bibfield  {journal} {\bibinfo  {journal} {Nat. Phys.}\ }\textbf {\bibinfo
+  {volume} {6}},\ \bibinfo {pages} {359} (\bibinfo {year} {2010})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Mengotti}\ \emph {et~al.}(2011)\citenamefont
+  {Mengotti}, \citenamefont {Heyderman}, \citenamefont {Rodr{\'\i}guez},
+  \citenamefont {Nolting}, \citenamefont {H{\"u}gli},\ and\ \citenamefont
+  {Braun}}]{Mengotti2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Mengotti}}, \bibinfo {author} {\bibfnamefont {L.~J.}\ \bibnamefont
+  {Heyderman}}, \bibinfo {author} {\bibfnamefont {A.~F.}\ \bibnamefont
+  {Rodr{\'\i}guez}}, \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Nolting}}, \bibinfo {author} {\bibfnamefont {R.~V.}\ \bibnamefont
+  {H{\"u}gli}},\ and\ \bibinfo {author} {\bibfnamefont {H.-B.}\ \bibnamefont
+  {Braun}},\ }\bibfield  {title} {\bibinfo {title} {Real-space observation of
+  emergent magnetic monopoles and associated dirac strings in artificial kagome
+  spin ice},\ }\href {https://doi.org/10.1038/nphys1794} {\bibfield  {journal}
+  {\bibinfo  {journal} {Nat. Phys.}\ }\textbf {\bibinfo {volume} {7}},\
+  \bibinfo {pages} {68} (\bibinfo {year} {2011})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Zhang}\ \emph {et~al.}(2013)\citenamefont {Zhang},
   \citenamefont {Gilbert}, \citenamefont {Nisoli}, \citenamefont {Chern},
   \citenamefont {Erickson}, \citenamefont {O'Brien}, \citenamefont {Leighton},
   \citenamefont {Lammert}, \citenamefont {Crespi},\ and\ \citenamefont
-  {Schiffer}}]{TODO-Zhang2013}%
+  {Schiffer}}]{Zhang2013}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
   {Zhang}}, \bibinfo {author} {\bibfnamefont {I.}~\bibnamefont {Gilbert}},
@@ -376,7 +385,7 @@
   {Anghinolfi}, \citenamefont {Luetkens}, \citenamefont {Perron}, \citenamefont
   {Flokstra}, \citenamefont {Sendetskyi}, \citenamefont {Suter}, \citenamefont
   {Prokscha}, \citenamefont {Derlet}, \citenamefont {Lee},\ and\ \citenamefont
-  {Heyderman}}]{TODO-Anghinolfi2015}%
+  {Heyderman}}]{Anghinolfi2015}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
   {Anghinolfi}}, \bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
@@ -395,7 +404,7 @@
 \bibitem [{\citenamefont {Farhan}\ \emph {et~al.}(2013)\citenamefont {Farhan},
   \citenamefont {Derlet}, \citenamefont {Kleibert}, \citenamefont {Balan},
   \citenamefont {Chopdekar}, \citenamefont {Wyss}, \citenamefont {Anghinolfi},
-  \citenamefont {Nolting},\ and\ \citenamefont {Heyderman}}]{TODO-Farhan2013}%
+  \citenamefont {Nolting},\ and\ \citenamefont {Heyderman}}]{Farhan2013}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
   {Farhan}}, \bibinfo {author} {\bibfnamefont {P.~M.}\ \bibnamefont {Derlet}},
@@ -414,7 +423,7 @@
   \citenamefont {Kleibert}, \citenamefont {Derlet}, \citenamefont {Anghinolfi},
   \citenamefont {Balan}, \citenamefont {Chopdekar}, \citenamefont {Wyss},
   \citenamefont {Gliga}, \citenamefont {Nolting},\ and\ \citenamefont
-  {Heyderman}}]{TODO-Farhan2014}%
+  {Heyderman}}]{Farhan2014}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
   {Farhan}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Kleibert}},
@@ -430,16 +439,6 @@
   {https://doi.org/10.1103/physrevb.89.214405} {\bibfield  {journal} {\bibinfo
   {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {89}},\ \bibinfo
   {pages} {214405} (\bibinfo {year} {2014})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Kenyon}\ \emph {et~al.}(2006)\citenamefont {Kenyon},
-  \citenamefont {Okounkov},\ and\ \citenamefont {Sheffield}}]{TODO-Kenyon2006}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
-  {Kenyon}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Okounkov}},\
-  and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Sheffield}},\
-  }\bibfield  {title} {\bibinfo {title} {Dimers and amoebae},\ }\href
-  {https://doi.org/10.4007/annals.2006.163.1019} {\bibfield  {journal}
-  {\bibinfo  {journal} {Ann. Math.}\ }\textbf {\bibinfo {volume} {163}},\
-  \bibinfo {pages} {1019} (\bibinfo {year} {2006})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Coraux}\ and\ \citenamefont
   {Rougemaille}(2024)}]{Coraux2024}%
   \BibitemOpen
@@ -466,7 +465,7 @@
   \bibinfo {pages} {207206} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Lantagne-Hurtubise}\ \emph
   {et~al.}(2018)\citenamefont {Lantagne-Hurtubise}, \citenamefont {Rau},\ and\
-  \citenamefont {Gingras}}]{TODO-Lantagne2018}%
+  \citenamefont {Gingras}}]{Lantagne2018}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {{\'E}.}~\bibnamefont
   {Lantagne-Hurtubise}}, \bibinfo {author} {\bibfnamefont {J.~G.}\ \bibnamefont
@@ -508,7 +507,7 @@
   {NoStop}%
 \bibitem [{\citenamefont {Nakagawa}\ \emph {et~al.}(2006)\citenamefont
   {Nakagawa}, \citenamefont {Hwang},\ and\ \citenamefont
-  {Muller}}]{TODO-Nakagawa2006}%
+  {Muller}}]{Nakagawa2006}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
   {Nakagawa}}, \bibinfo {author} {\bibfnamefont {H.~Y.}\ \bibnamefont
@@ -546,8 +545,7 @@
   {https://doi.org/10.1088/0022-3719/11/16/022} {\bibfield  {journal} {\bibinfo
    {journal} {J. Phys. C}\ }\textbf {\bibinfo {volume} {11}},\ \bibinfo {pages}
   {3535} (\bibinfo {year} {1978})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Bak}\ and\ \citenamefont
-  {Bruinsma}(1982)}]{TODO-Bak1982}%
+\bibitem [{\citenamefont {Bak}\ and\ \citenamefont {Bruinsma}(1982)}]{Bak1982}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
   {Bak}}\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Bruinsma}},\
@@ -556,7 +554,7 @@
   {https://doi.org/10.1103/PhysRevLett.49.249} {\bibfield  {journal} {\bibinfo
   {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {49}},\ \bibinfo
   {pages} {249} (\bibinfo {year} {1982})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Otsuka}(2011)}]{TODO-Otsuka2011}%
+\bibitem [{\citenamefont {Otsuka}(2011)}]{Otsuka2011}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
   {Otsuka}},\ }\bibfield  {title} {\bibinfo {title} {Monomer-dimer mixture on a
@@ -566,7 +564,7 @@
   {2011})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Macdonald}\ \emph {et~al.}(2011)\citenamefont
   {Macdonald}, \citenamefont {Holdsworth},\ and\ \citenamefont
-  {Melko}}]{TODO-Macdonald2011}%
+  {Melko}}]{Macdonald2011}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~J.}\ \bibnamefont
   {Macdonald}}, \bibinfo {author} {\bibfnamefont {P.~C.~W.}\ \bibnamefont
