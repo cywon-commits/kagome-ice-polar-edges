@@ -161,5 +161,5 @@
 
 - `paper-outline.md`를 작성 가이드의 W1(핵심 문장, 주장 목록 C1~C13, 넣지 않는 것)과 W2(그림 목록, 절별 핵심 문장)로 다시 썼다. **확인 대기.** 확인 전에는 본문을 쓰지 않는다.
 - `figures/style.py`(공통 양식)와 데이터 그림 초안 네 개(Fig. 2, 3, 5, 6)를 최종 폭 3.375 in로 만들었다. 겹침·잘림 점검 통과(P3의 일부). Fig. 1과 Fig. 4는 구성 승인 뒤 작성.
-- `manuscript/`에 REVTeX 4.2 틀(`main.tex`, `refs.bib`, `CHANGES.md`). 이 작업 환경에는 REVTeX가 없어 컴파일하지 못했다. 임시 클래스로 미리보기를 만들지 않았다.
+- `manuscript/`에 REVTeX 4.2 틀(`main.tex`, `refs.bib`, `CHANGES.md`). REVTeX 4.2f 배포본(revtex-tds-2023-05-30)으로 `manuscript/build.sh`가 오류 없이 컴파일한다(글꼴 모두 내장, Type 3 없음). 그림은 build.sh가 figures/의 PDF를 복사해 쓴다.
 - 참고문헌은 모두 TODO- 접두어(원문 미확인).
