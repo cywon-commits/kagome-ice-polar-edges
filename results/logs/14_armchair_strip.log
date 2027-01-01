@@ -1,0 +1,9 @@
+rows=8 period=6 H=6.06 ell=0.0: 178 coverings, lowest -70.1816 D (degeneracy 1); unconstrained best -70.1816 D, difference -0.0000, vertices off charge order 0  1s
+rows=8 period=6 H=6.06 ell=0.5: 178 coverings, lowest -85.0798 D (degeneracy 1); unconstrained best -85.0798 D, difference -0.0000, vertices off charge order 0  2s
+rows=8 period=6 H=6.06 ell=0.8: 178 coverings, lowest -153.0749 D (degeneracy 1); unconstrained best -153.0749 D, difference -0.0000, vertices off charge order 0  2s
+rows=12 period=6 H=9.53 ell=0.0: 3329 coverings, lowest -106.5460 D (degeneracy 1); unconstrained best -106.5460 D, difference -0.0000, vertices off charge order 40  4s
+rows=12 period=6 H=9.53 ell=0.5: 3329 coverings, lowest -128.7815 D (degeneracy 1); unconstrained best -128.7815 D, difference -0.0000, vertices off charge order 0  5s
+rows=12 period=6 H=9.53 ell=0.8: 3329 coverings, lowest -230.6333 D (degeneracy 1); unconstrained best -230.6333 D, difference -0.0000, vertices off charge order 0  6s
+rows=12 period=12 H=9.53 ell=0.0: 2092481 coverings, lowest -213.3259 D (degeneracy 2); unconstrained best -213.3259 D, difference +0.0000, vertices off charge order 0  348s
+rows=12 period=12 H=9.53 ell=0.5: 2092481 coverings, lowest -257.7979 D (degeneracy 2); unconstrained best -257.7979 D, difference +0.0000, vertices off charge order 0  353s
+rows=12 period=12 H=9.53 ell=0.8: 2092481 coverings, lowest -461.5032 D (degeneracy 2); unconstrained best -461.5032 D, difference +0.0000, vertices off charge order 0  357s

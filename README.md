@@ -62,7 +62,7 @@ is the point dipole. Fields are in `D` per island moment.
 Each figure is made at final width by one script (shared style in `figures/style.py`):
 
     python figures/fig1_mapping.py                     # needs data/example_states.npz (scripts/13)
-    python figures/fig2_polar_edges.py                 # needs data/example_states.npz (scripts/13)
+    python figures/fig2_polar_edges.py                 # needs data/example_states.npz (scripts/13, then scripts/14)
     python figures/fig3_edge_energy.py                 # needs results/03, results/07
     python figures/fig4_reconstruction_staircase.py    # needs results/03
     python figures/fig5_pair_model.py                  # needs results/11

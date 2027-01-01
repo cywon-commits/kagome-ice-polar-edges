@@ -622,3 +622,35 @@ def enumerate_fixed(S, Qt, cap=3_000_000):
 
     rec(0)
     return np.array(out, dtype=np.int8)
+
+
+def armchair_strip(nrows, q):
+    """Spin strip with armchair edges along x: nrows rows of vertices spaced sqrt(3)/2 in y, period 3q along x.
+    Each row holds one A and one B vertex per period, joined by a horizontal bond; the edge rows are two-coordinated."""
+    Lx = 3.0 * q
+    vid, V, sub = {}, [], []
+    for k in range(nrows):
+        off = 1.5 * (k % 2)
+        for m in range(q):
+            for t in (0, 1):                                   # t = 0: A, t = 1: B
+                vid[(k, m, t)] = len(V)
+                V.append((off + 3 * m + t, -k * S3 / 2))
+                sub.append(t)
+    V, sub = np.array(V), np.array(sub)
+    B = []
+    for k in range(nrows):
+        for m in range(q):
+            a = vid[(k, m, 0)]
+            B.append((a, vid[(k, m, 1)]))                      # horizontal bond
+            for kk in (k - 1, k + 1):                          # B neighbour at x - 1/2 in the rows above and below
+                if 0 <= kk < nrows:
+                    mm = (m - 1) % q if k % 2 == 0 else m      # B of row kk sits at x_A - 1/2
+                    B.append((a, vid[(kk, mm, 1)]))
+    BA = np.array(B)
+    d = V[BA[:, 1]] - V[BA[:, 0]]
+    d[:, 0] -= Lx * np.round(d[:, 0] / Lx)
+    assert np.allclose(np.linalg.norm(d, axis=1), 1.0)
+    pos = V[BA[:, 0]] + d / 2
+    deg = np.bincount(BA.ravel(), minlength=len(V))
+    return dict(nrows=nrows, q=q, V=V, sub=sub, BA=BA, e=d, pos=pos, Lx=Lx, deg=deg, nB=len(BA), nV=len(V),
+                H=(nrows - 1) * S3 / 2)

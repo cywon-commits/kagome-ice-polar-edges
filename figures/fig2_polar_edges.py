@@ -11,7 +11,6 @@ sys.path.insert(0, str(ROOT))
 import style  # noqa: E402
 import lattice_draw as ld  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
-from matplotlib.collections import LineCollection  # noqa: E402
 from polar_edges import core as pe  # noqa: E402
 
 S3 = np.sqrt(3.0)
@@ -34,24 +33,17 @@ def make():
     axs[2].text(np.mean(xl), ytop + 0.95, "one defect per three edge sites", ha="center", va="center", color=style.C_ZIGZAG)
     axs[2].text(np.mean(xl), ybot - 0.95, "edges compensated", ha="center", va="center", color=style.C_ZIGZAG)
     # armchair strip: vertex charges of the charge-ordered state
-    V, Q, T, edge = pe.charge_strip("armchair", 6.5)
+    # armchair strip: lowest dimer covering from exact enumeration (scripts/14_armchair_strip.py)
+    Sa = pe.armchair_strip(8, 2)
     ax = axs[1]
-    reps = range(-1, 6)
-    P = np.concatenate([V + k * np.asarray(T) for k in reps])[:, ::-1]      # swap axes: edges horizontal, period 3 along x
-    Qr = np.tile(Q, len(reps))
-    d = np.linalg.norm(P[:, None, :] - P[None, :, :], axis=2)
-    i, j = np.where(np.triu(np.abs(d - 1.0) < 1e-6))
-    ax.add_collection(LineCollection(np.stack([P[i], P[j]], axis=1), colors="#B8B8B8", linewidths=0.5, zorder=1))
-    ax.plot(P[Qr > 0.5, 0], P[Qr > 0.5, 1], "o", ms=3.6, mfc="black", mec="black", mew=0.5, zorder=3)
-    ax.plot(P[Qr < -0.5, 0], P[Qr < -0.5, 1], "o", ms=3.6, mfc="white", mec="black", mew=0.5, zorder=3)
-    ax.set_aspect("equal")
-    ax.axis("off")
-    lo, hi = P[:, 1].min(), P[:, 1].max()
-    span, c0, cy = xl[1] - xl[0], 4.5, (P[:, 1].min() + P[:, 1].max()) / 2
+    ld.draw_strip(ax, Sa, st["armchair_8_2"].astype(float), ms=3.6, lw_d=1.8)
+    span = xl[1] - xl[0]
+    cy = (Sa["V"][:, 1].max() + Sa["V"][:, 1].min()) / 2
     hh = (ytop - ybot) / 2 + 1.5
-    ax.set_xlim(c0 - span / 2, c0 + span / 2)
+    ax.set_xlim(0.25, 0.25 + span)
     ax.set_ylim(cy - hh, cy + hh)
-    ax.text(c0, cy + hh - 0.55, "armchair edge: no bound charge", ha="center", va="center", color=style.C_ARMCHAIR)
+    ax.text(0.25 + span / 2, cy + hh - 0.55, "no bound charge", ha="center", va="center", color=style.C_ARMCHAIR)
+    ax.text(0.25 + span / 2, cy - hh + 0.55, "armchair edges: no defects", ha="center", va="center", color=style.C_ARMCHAIR)
     for ax, s in zip(axs, "abc"):
         ax.text(0.01, 1.0, "(%s)" % s, transform=ax.transAxes, fontsize=9, fontweight="bold", va="bottom", ha="left")
     h = [plt.Line2D([], [], marker="o", ls="none", mfc="black", mec="black", ms=3.6, label=r"vertex charge $+1$"),
