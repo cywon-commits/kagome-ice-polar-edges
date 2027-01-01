@@ -1,5 +1,5 @@
-"""Fig. 3: one-third reconstruction and the field staircase (vertex-charge model).
-python figures/fig3_reconstruction_staircase.py   Reads results/03_strip_charge_model.json."""
+"""Fig. 4: one-third reconstruction and the field staircase (vertex-charge model).
+python figures/fig4_reconstruction_staircase.py   Reads results/03_strip_charge_model.json."""
 import json
 import sys
 from pathlib import Path
@@ -52,4 +52,4 @@ def make():
 
 
 if __name__ == "__main__":
-    style.save(make(), "fig3_reconstruction_staircase")
+    style.save(make(), "fig4_reconstruction_staircase")

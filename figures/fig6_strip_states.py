@@ -1,5 +1,5 @@
-"""Fig. 5: the reconstructed strip and the walls made by removing or adding one defect.
-python figures/fig5_strip_states.py   Reads data/example_states.npz (scripts/13_example_states.py)."""
+"""Fig. 6: the reconstructed strip and the walls made by removing or adding one defect.
+python figures/fig6_strip_states.py   Reads data/example_states.npz (scripts/13_example_states.py)."""
 import sys
 from pathlib import Path
 
@@ -33,4 +33,4 @@ def make():
 
 
 if __name__ == "__main__":
-    style.save(make(), "fig5_strip_states")
+    style.save(make(), "fig6_strip_states")

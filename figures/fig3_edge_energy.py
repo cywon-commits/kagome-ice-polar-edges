@@ -1,4 +1,4 @@
-"""Fig. 2: energy of one edge charge defect versus strip width.  python figures/fig2_edge_energy.py
+"""Fig. 3: energy of one edge charge defect versus strip width.  python figures/fig3_edge_energy.py
 Reads results/03_strip_charge_model.json and results/07_stage2_checks.json."""
 import json
 import math
@@ -50,4 +50,4 @@ def make():
 
 
 if __name__ == "__main__":
-    style.save(make(), "fig2_edge_energy")
+    style.save(make(), "fig3_edge_energy")

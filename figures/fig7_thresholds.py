@@ -1,5 +1,5 @@
-"""Fig. 6: both plateau thresholds grow by 3w per zigzag chain.
-python figures/fig6_thresholds.py   Reads results/12_plateau_thresholds.json, 11_bulk_tilings.json, 12_threshold_slopes.json."""
+"""Fig. 7: both plateau thresholds grow by 3w per zigzag chain.
+python figures/fig7_thresholds.py   Reads results/12_plateau_thresholds.json, 11_bulk_tilings.json, 12_threshold_slopes.json."""
 import json
 import sys
 from pathlib import Path
@@ -55,4 +55,4 @@ def make():
 
 
 if __name__ == "__main__":
-    style.save(make(), "fig6_thresholds")
+    style.save(make(), "fig7_thresholds")

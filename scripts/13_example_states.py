@@ -1,6 +1,6 @@
-"""Spin states drawn in Figs. 1 and 5 (saved to data/example_states.npz).
-Fig. 1: strip of 5 chains, period 6: unreconstructed (rho = 0) and exact lowest state at rho = 1/3.
-Fig. 5: strip of 6 chains, period 12, point dipoles: lowest states found at 3, 4, 5 defects per edge."""
+"""Spin states drawn in Figs. 1, 2 and 6 (saved to data/example_states.npz).
+Fig. 2: strip of 5 chains, period 6: unreconstructed (rho = 0) and exact lowest state at rho = 1/3.
+Figs. 1 and 6: strip of 6 chains, period 12, point dipoles: lowest states found at 3, 4, 5 defects per edge."""
 import json
 import sys
 from pathlib import Path
@@ -26,7 +26,7 @@ def charges_for(S, n, sft):
     return Qt
 
 
-# Fig. 1
+# Fig. 2
 S = pe.spin_strip(5, 6)
 J = pe.spin_strip_J(S, 0.0)
 s0 = np.ones(S["nB"], np.int8)
@@ -40,9 +40,9 @@ for sft in range(3):
     if best is None or E[i] < best[0]:
         best = (float(E[i]), st[i].copy(), sft)
 out["f1_third"] = best[1]
-print("Fig. 1 states: 5 chains, period 6; exact minimum at rho = 1/3: E = %.4f D (shift %d)" % (best[0], best[2]))
+print("Fig. 2 states: 5 chains, period 6; exact minimum at rho = 1/3: E = %.4f D (shift %d)" % (best[0], best[2]))
 
-# Fig. 4
+# Figs. 1 and 6
 S = pe.spin_strip(6, 12)
 J = pe.spin_strip_J(S, 0.0)
 eps = json.load(open(ROOT / "results" / "02_dumbbell_full_space.json"))["0.0"]["eps"]
@@ -63,5 +63,5 @@ for n in (3, 4, 5):
             if bestn is None or E < bestn[0]:
                 bestn = (float(E), sb.copy(), sft)
     out["f5_n%d" % n] = bestn[1].astype(np.int8)
-    print("Fig. 5 state, %d defects per edge: E = %.4f D (script 12: %.4f), shift %d" % (n, bestn[0], ref["E"][str(n)], bestn[2]))
+    print("Fig. 6 state, %d defects per edge: E = %.4f D (script 12: %.4f), shift %d" % (n, bestn[0], ref["E"][str(n)], bestn[2]))
 np.savez_compressed(ROOT / "data" / "example_states.npz", **out)

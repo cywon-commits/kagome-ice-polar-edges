@@ -1,4 +1,4 @@
-"""Fig. 1: how charge order ends at a zigzag and at an armchair edge.  python figures/fig1_polar_edges.py
+"""Fig. 2: how charge order ends at a zigzag and at an armchair edge.  python figures/fig2_polar_edges.py
 Reads data/example_states.npz (scripts/13_example_states.py)."""
 import sys
 from pathlib import Path
@@ -63,4 +63,4 @@ def make():
 
 
 if __name__ == "__main__":
-    style.save(make(), "fig1_polar_edges")
+    style.save(make(), "fig2_polar_edges")
