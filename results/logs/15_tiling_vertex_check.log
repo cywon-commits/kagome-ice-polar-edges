@@ -1,0 +1,11 @@
+1. vertex degrees of periodic coverings (fractions per hexagon)
+sqrt3                      deg3=0.667 deg4bent=0.000 deg4straight=0.000 deg5=0.000 deg6=0.333  mean degree=4.0000  meta pairs=2.000 (3*deg3+deg4bent=2.000)  para=0.000
+single_orientation_bond0   deg3=0.000 deg4bent=0.000 deg4straight=1.000 deg5=0.000 deg6=0.000  mean degree=4.0000  meta pairs=0.000 (3*deg3+deg4bent=0.000)  para=1.000
+single_orientation_bond1   deg3=0.000 deg4bent=0.000 deg4straight=1.000 deg5=0.000 deg6=0.000  mean degree=4.0000  meta pairs=0.000 (3*deg3+deg4bent=0.000)  para=1.000
+herringbone                deg3=0.000 deg4bent=1.000 deg4straight=0.000 deg5=0.000 deg6=0.000  mean degree=4.0000  meta pairs=1.000 (3*deg3+deg4bent=1.000)  para=0.000
+400 random coverings of a 6x6 cell: max |mean degree - 4| = 8.9e-16, max mismatch of pair counts = 1.9e-16
+2. pair model with w, p, e0 of scripts/11 (not refitted) on 12 random coverings
+ell=0.0  w=0.0857: energies span 0.0670 D per hexagon; residual rms 0.00015, max 0.00021 (0.2% of w)  26s
+ell=0.5  w=0.0484: energies span 0.0376 D per hexagon; residual rms 0.00008, max 0.00011 (0.2% of w)  59s
+ell=0.8  w=0.0111: energies span 0.0086 D per hexagon; residual rms 0.00001, max 0.00002 (0.2% of w)  92s
+degrees present in the random set: deg5 max 0.333, deg6 max 0.194, deg4straight max 0.222
